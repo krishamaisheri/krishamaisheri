@@ -134,8 +134,6 @@ stack   : PyTorch, MongoDB, FastAPI
   <img src="https://raw.githubusercontent.com/krishamaisheri/krishamaisheri/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/>
 </picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishamaisheri&bg_color=0d1117&color=c4b5fd&line=db2777&point=4ef0c1&area=true&area_color=6d28d9&hide_border=true" width="100%" alt="Contribution activity graph"/>
-
 <img src="https://streak-stats.demolab.com?user=krishamaisheri&hide_border=true&background=0d1117&ring=db2777&fire=4ef0c1&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="70%" alt="Contribution streak"/>
 
 </div>
