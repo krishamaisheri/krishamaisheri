@@ -13,23 +13,21 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg">
-  <img src="assets/terminal.svg" width="100%" alt="Building Verity AI, forging a team of coding agents, wiring an agent orb and learning German. Ask me about responsible AI, RAG, multi-agent systems, LLM evals and hackathons.">
+  <img src="assets/terminal.svg" width="100%" alt="Building VerityAI, forging AgileForge and learning German. Founding VP of DJS CodeAI. Ask me about responsible AI, RAG, multi-agent systems, LLM evals and hackathons.">
 </picture>
 
-<h3>Things I'm building</h3>
+<h3>Projects</h3>
 
-<img src="assets/card-verity.svg" width="400" alt="Verity AI: one layer to evaluate and govern AI systems. A final-year team build.">
-<img src="assets/card-forge.svg" width="400" alt="FORGE: a team of coding agents for agile sprints, with a Scrum Master, developers, QA and a verifier.">
-<img src="assets/card-clause.svg" width="400" alt="ClauseFinder: retrieval that finds the clause you need in a long contract.">
-<img src="assets/card-video.svg" width="400" alt="Video RAG: question answering over long videos using hierarchical retrieval.">
-<img src="assets/card-orb.svg" width="400" alt="Agent Orb: a globe that lights up to show what an AI agent is doing.">
-<img src="assets/card-deutsch.svg" width="400" alt="Deutsch Coach: a German learning app that runs cheap checks first and calls an LLM last.">
+<a href="https://github.com/Krishil-Parikh/VerityAI"><img src="assets/card-verity.svg" width="400" alt="VerityAI: benchmarks LLMs side by side and scores them on 40+ Responsible AI metrics."></a>
+<img src="assets/card-forge.svg" width="400" alt="AgileForge: an AI software team where a Scrum Master agent plans sprints and developer and QA agents deliver.">
+<a href="https://tinyurl.com/y2ub7eu4"><img src="assets/card-puja.svg" width="400" alt="PujaVerify: computer vision and NLP verify that an online ritual was performed correctly."></a>
+<a href="https://tinyurl.com/5bkv8tha"><img src="assets/card-clairva.svg" width="400" alt="Clairva AI: explainable triage decisions and patient-to-hospital assignment."></a>
 
 <br><br>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg">
-  <img src="assets/toolbox.svg" width="100%" alt="LangGraph, LangChain, RAG, multi-agent systems, LLM-as-a-judge, FAISS, ChromaDB, Qdrant, Weaviate, PyTorch, TensorFlow, Hugging Face, scikit-learn, OpenCV, Python, TypeScript, SQL, FastAPI, Pandas, NumPy, Docker, Kubernetes, AWS, Azure, PostgreSQL, MongoDB, Prometheus, Grafana, Git">
+  <img src="assets/toolbox.svg" width="100%" alt="LangGraph, LangChain, RAG, Multi-agent systems, LLM-as-a-judge, Ollama, vLLM, FAISS, ChromaDB, Weaviate, PyTorch, TensorFlow, Hugging Face, scikit-learn, OpenCV, PuLP, Python, TypeScript, SQL, FastAPI, React Native, Pandas, NumPy, Docker, Kubernetes, AWS, Azure, PostgreSQL, MongoDB, DynamoDB, Prometheus, Grafana, Arize Phoenix, Git">
 </picture>
 
 <br><br>
@@ -43,7 +41,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
-  <img src="assets/footer.svg" width="100%" alt="Off the keyboard I debate, sing, play badminton, read and write. I speak Gujarati, English, Hindi and some German. Founding VP of DJS CodeAI. Let's build something.">
+  <img src="assets/footer.svg" width="100%" alt="Beyond code: badminton smasher, singer, debate enjoyer, bookworm, writer. Let's build something.">
 </picture>
 
 </div>
