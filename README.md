@@ -1,106 +1,49 @@
-<h1 align="center">Hi there, I'm Krisha 👋</h1>
+<div align="center">
 
-<h3 align="center">AI/ML Engineer • Responsible AI • Multi-Agent Systems • RAG</h3>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Krisha Maisheri. I build AI agents, and the checks that keep them honest.">
+</picture>
 
-<p align="center">
-  <a href="https://linkedin.com/in/krisha-maisheri">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:krisha.maisheri16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/krishamaisheri">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<a href="https://linkedin.com/in/krisha-maisheri"><img src="assets/btn-linkedin.svg" height="42" alt="Connect on LinkedIn"></a>
+&nbsp;
+<a href="mailto:krisha.maisheri16@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email me"></a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=krishamaisheri&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/badge/SGPA-9.64%2F10-success?style=flat" />
-  <img src="https://img.shields.io/badge/Open%20to-Research%20%7C%20MLE%20Roles-blue?style=flat" />
-</p>
+<br><br>
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg">
+  <img src="assets/terminal.svg" width="100%" alt="Building Verity AI, forging a team of coding agents, wiring an agent orb and learning German. Ask me about responsible AI, RAG, multi-agent systems, LLM evals and hackathons.">
+</picture>
 
-### 🧠 About Me
+<h3>Things I'm building</h3>
 
-- 🎓 BTech in **Artificial Intelligence & Machine Learning** @ DJ Sanghvi College of Engineering, Mumbai — SGPA 9.64/10
-- 🔭 Currently working on **Responsible AI evaluation frameworks**, **agentic evaluation systems**, and **RAG-based multi-agent architectures**
-- 🌱 Deep-diving into **LangGraph orchestration**, **LLM-as-a-Judge evaluation**, and **AI governance/telemetry**
-- 🎯 Applying for **Master's in Computer Science** (USA / Germany / Switzerland) — 2027 intake
-- 🏛️ Founder & Vice President of **DJS CodeAI**
-- 🗣️ Cleared **Goethe-Zertifikat A2** (German)
-- 💬 Ask me about: Responsible AI, RAG, multi-agent systems, LLM evaluation, or hackathons
+<img src="assets/card-verity.svg" width="400" alt="Verity AI: one layer to evaluate and govern AI systems. A final-year team build.">
+<img src="assets/card-forge.svg" width="400" alt="FORGE: a team of coding agents for agile sprints, with a Scrum Master, developers, QA and a verifier.">
+<img src="assets/card-clause.svg" width="400" alt="ClauseFinder: retrieval that finds the clause you need in a long contract.">
+<img src="assets/card-video.svg" width="400" alt="Video RAG: question answering over long videos using hierarchical retrieval.">
+<img src="assets/card-orb.svg" width="400" alt="Agent Orb: a globe that lights up to show what an AI agent is doing.">
+<img src="assets/card-deutsch.svg" width="400" alt="Deutsch Coach: a German learning app that runs cheap checks first and calls an LLM last.">
 
----
+<br><br>
 
-### 🛠️ Tech Stack
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg">
+  <img src="assets/toolbox.svg" width="100%" alt="LangGraph, LangChain, RAG, multi-agent systems, LLM-as-a-judge, FAISS, ChromaDB, Qdrant, Weaviate, PyTorch, TensorFlow, Hugging Face, scikit-learn, OpenCV, Python, TypeScript, SQL, FastAPI, Pandas, NumPy, Docker, Kubernetes, AWS, Azure, PostgreSQL, MongoDB, Prometheus, Grafana, Git">
+</picture>
 
-**Languages & Core**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-</p>
+<br><br>
 
-**Machine Learning & AI Systems**
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/trophies-mobile.svg">
+  <img src="assets/trophies.svg" width="100%" alt="Google Girl Hackathon finalist. 2nd runner-up at CodeShastra XII. 2nd runner-up at the Catnip Infotech GenAI Hackathon.">
+</picture>
 
-**Retrieval & Vector Stores**
-<p>
-  <img src="https://img.shields.io/badge/ChromaDB-6E56CF?style=flat-square" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Weaviate-00C58E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-</p>
+<br><br>
 
-**Backend, DevOps & Observability**
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
+  <img src="assets/footer.svg" width="100%" alt="Off the keyboard I debate, sing, play badminton, read and write. I speak Gujarati, English, Hindi and some German. Founding VP of DJS CodeAI. Let's build something.">
+</picture>
 
----
-
-### 🏆 Achievements
-
-- 🥉 **2nd Runner-Up**, Codeshastra XII Hackathon — AI-powered platform for transparent online religious services
-- 🏅 **Finalist**, Google Girl Hackathon — selected among 50,000+ candidates
-- 🥈 **Runner-Up**, Catnip Infotech GenAI Hackathon — GenAI-based supply chain optimization system
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=krishamaisheri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishamaisheri&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=krishamaisheri&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=krishamaisheri&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-<p align="center"><i>Let's connect — always happy to talk Responsible AI, agentic systems, or research collaborations.</i></p>
+</div>
