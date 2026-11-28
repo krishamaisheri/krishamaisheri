@@ -1,148 +1,131 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:41295a,50:8e2de2,100:ff6fb5&height=230&section=header&text=Krisha%20Maisheri&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer&descAlignY=57&descSize=20&animation=twinkling" width="100%" alt="Krisha Maisheri, AI/ML Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f766e,50:6d28d9,100:db2777&height=260&section=header&text=Krisha%20Maisheri&fontSize=56&fontColor=ffffff&animation=fadeIn&stroke=4ef0c1&strokeWidth=1" width="100%" alt="Krisha Maisheri"/>
 
-<a href="https://github.com/krishamaisheri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=C77DFF&center=true&vCenter=true&width=700&lines=I+build+AI+agents...;...and+keep+them+honest;Responsible+AI+%7C+RAG+%7C+Multi-Agent+Systems;Founding+VP+%40+DJS+CodeAI;Hackathon+regular" alt="I build AI agents and keep them honest. Responsible AI, RAG, multi-agent systems."/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=1200&color=2DD4A7&multiline=true&width=560&height=150&lines=%24+boot+krisha.agent;%5Bok%5D+loaded%3A+RAG%2C+agents%2C+LLM+evals;%5Bok%5D+guardrails%3A+ON;%5Bok%5D+location%3A+Mumbai%2C+India;%3E+ready.+what+are+we+building%3F" alt="Booting krisha.agent. Loaded RAG, agents and LLM evals. Guardrails on. Location Mumbai. Ready."/>
 
-📍 **Mumbai, India**
-
-<img src="https://komarev.com/ghpvc/?username=krishamaisheri&label=Profile%20Views&color=8e2de2&style=for-the-badge" alt="profile views"/>
+<a href="https://linkedin.com/in/krisha-maisheri"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:krisha.maisheri16@gmail.com"><img src="https://img.shields.io/badge/Email-db2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
-<br>
+---
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="30" alt="⚡"> About Me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="32" alt="🤖"> System Prompt
 
-```python
-class Krisha:
-    role      = "AI/ML Engineer"
-    studying  = "B.Tech in AI & ML @ DJ Sanghvi (2023-2027)"
-    founded   = "DJS CodeAI, as Founding Vice President"
-    into      = ["Responsible AI", "RAG", "Multi-agent systems", "LLM evaluation"]
-    building  = ["VerityAI", "AgileForge"]
-    learning  = "German 🇩🇪"
-    ask_me    = "How do you know your LLM isn't making it up?"
+> **You are Krisha**, an AI/ML engineer who studies AI & ML at DJ Sanghvi and was Founding Vice President of **DJS CodeAI**.
+> You build agents. You do not trust them until they pass the checks.
+> When someone says *"the LLM said so"*, you ask for the evidence.
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="32" alt="⚡"> How I Think
+
+```mermaid
+flowchart LR
+    A([💡 Problem]) --> B[🧠 Plan]
+    B --> C[⚒️ Build]
+    C --> D{⚖️ Judge}
+    D -- hallucinating? --> C
+    D -- grounded --> E([🚀 Ship])
+
+    classDef start fill:#6d28d9,stroke:#c4b5fd,color:#ffffff
+    classDef work fill:#1e1b4b,stroke:#818cf8,color:#ffffff
+    classDef judge fill:#0f766e,stroke:#5eead4,color:#ffffff
+    classDef ship fill:#db2777,stroke:#fbcfe8,color:#ffffff
+    class A start
+    class B,C work
+    class D judge
+    class E ship
 ```
 
-<br>
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" alt="🚀"> Agent Runs
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30" alt="🔥"> Tech Stack
+<sub>My projects. Click one to open its trace.</sub>
 
-<div align="center">
+<details open>
+<summary><b>🛡️ VerityAI</b> &nbsp;·&nbsp; <i>who judges the LLMs?</i></summary>
 
-**Languages, ML & Backend**
+```yaml
+input  : the same Right-to-Information query, sent to Llama, Mistral and Gemma
+tools  : RAG pipelines, FastAPI, AWS
+judge  : fairness, hallucination risk, explainability, robustness, security, drift
+guard  : three-layer grounding check filters unsafe answers
+output : 40+ metrics, side by side
+```
 
-<img src="https://skillicons.dev/icons?i=py,ts,pytorch,tensorflow,sklearn,opencv,fastapi,react,postgres,mongodb" alt="Python, TypeScript, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, React Native, PostgreSQL, MongoDB"/>
+[![Code](https://img.shields.io/badge/code-0f766e?style=flat-square&logo=github&logoColor=white)](https://github.com/Krishil-Parikh/VerityAI)
+[![PyPI](https://img.shields.io/badge/pip%20install-rti--ethics--engine-6d28d9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/rti-ethics-engine/)
 
-**Cloud & DevOps**
+</details>
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,dynamodb,prometheus,grafana,vercel,git,github" alt="Docker, Kubernetes, AWS, Azure, DynamoDB, Prometheus, Grafana, Vercel, Git, GitHub"/>
+<details>
+<summary><b>⚒️ AgileForge</b> &nbsp;·&nbsp; <i>a whole software team, made of agents</i></summary>
 
-**LLMs & Agents**
+```yaml
+input  : a problem statement from a small business
+plan   : Scrum Master agent writes the backlog and plans sprints
+build  : specialised developer agents work in parallel
+judge  : QA and verifier agents test and review before the Git merge
+extras : agent-to-agent chat, memory, resume from checkpoint, terminal UI
+stack  : TypeScript
+```
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-<img src="https://img.shields.io/badge/vLLM-6E56CF?style=for-the-badge" alt="vLLM"/>
-<img src="https://img.shields.io/badge/RAG-8e2de2?style=for-the-badge" alt="RAG"/>
-<br>
-<img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge" alt="ChromaDB"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
-<img src="https://img.shields.io/badge/Weaviate-00C58E?style=for-the-badge" alt="Weaviate"/>
-<img src="https://img.shields.io/badge/Arize%20Phoenix-F46800?style=for-the-badge" alt="Arize Phoenix"/>
+</details>
 
-</div>
+<details>
+<summary><b>🪔 PujaVerify</b> &nbsp;·&nbsp; <i>was the ritual actually performed?</i> &nbsp;🏆</summary>
 
-<br>
+```yaml
+input  : a live online puja
+see    : computer vision spots the ritual items
+hear   : NLP analyses the chants
+trust  : geo-validation and trust scoring
+works  : offline-first, made for patchy networks
+stack  : React Native, FastAPI
+```
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="30" alt="🚀"> Projects
+[![Open](https://img.shields.io/badge/open%20project-db2777?style=flat-square)](https://tinyurl.com/y2ub7eu4)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### 🛡️ VerityAI
+<details>
+<summary><b>🏥 Clairva AI</b> &nbsp;·&nbsp; <i>triage that explains itself</i></summary>
 
-A Responsible AI platform that benchmarks LLMs side by side and scores them on **40+ metrics**, from fairness to hallucination risk.
+```yaml
+input   : patient cases and medical images
+predict : CNN and CNN-LSTM models, 90%+ test accuracy
+explain : LLM clinical reasoning and live patient summaries
+assign  : PuLP optimiser matches patients to hospitals
+stack   : PyTorch, MongoDB, FastAPI
+```
 
-`FastAPI` `RAG` `LLMs` `AWS`
+[![Open](https://img.shields.io/badge/open%20project-db2777?style=flat-square)](https://tinyurl.com/5bkv8tha)
 
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Krishil-Parikh/VerityAI)
-[![PyPI](https://img.shields.io/badge/PyPI-rti--ethics--engine-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/rti-ethics-engine/)
+</details>
 
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AgileForge
-
-An AI software team. A Scrum Master agent plans the sprints, developer agents build in parallel, and QA and verifier agents check the code before merge.
-
-`TypeScript` `Multi-Agent LLMs` `Git`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🪔 PujaVerify
-
-🏆 *2nd Runner-Up, CodeShastra XII*
-
-An offline-first app that uses computer vision and NLP to verify that an online ritual was performed correctly.
-
-`React Native` `Computer Vision` `NLP` `FastAPI`
-
-[![View](https://img.shields.io/badge/View%20Project-8e2de2?style=flat-square)](https://tinyurl.com/y2ub7eu4)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 Clairva AI
-
-Explainable triage decisions, plus an optimizer that assigns patients to hospitals under high load.
-
-`PyTorch` `PuLP` `MongoDB` `LLMs`
-
-[![View](https://img.shields.io/badge/View%20Project-8e2de2?style=flat-square)](https://tinyurl.com/5bkv8tha)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="30" alt="🏆"> Hackathon Wins
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt="🔥"> Toolbelt
 
 <div align="center">
 
-| 🏅 Finalist | 🥉 2nd Runner-Up | 🥉 2nd Runner-Up |
-|:---:|:---:|:---:|
-| **Google Girl Hackathon**<br>out of 50,000+ candidates | **CodeShastra XII**<br>built PujaVerify | **Catnip Infotech GenAI**<br>supply chain optimization |
+| | |
+|:--|:--|
+| **🧠 Reason** | ![LangGraph](https://img.shields.io/badge/LangGraph-1e1b4b?style=flat-square&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1e1b4b?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-1e1b4b?style=flat-square&logo=ollama&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-1e1b4b?style=flat-square) |
+| **🔎 Retrieve** | ![ChromaDB](https://img.shields.io/badge/ChromaDB-0f766e?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0f766e?style=flat-square) ![Weaviate](https://img.shields.io/badge/Weaviate-0f766e?style=flat-square) |
+| **🏋️ Train** | <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv" height="40" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV"/> |
+| **🛠️ Build** | <img src="https://skillicons.dev/icons?i=ts,fastapi,react,postgres,mongodb,dynamodb" height="40" alt="TypeScript, FastAPI, React Native, PostgreSQL, MongoDB, DynamoDB"/> |
+| **🚢 Ship** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,prometheus,grafana,git" height="40" alt="Docker, Kubernetes, AWS, Azure, Prometheus, Grafana, Git"/> |
 
 </div>
 
-<br>
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="32" alt="🏆"> Eval Results
 
-## 📊 GitHub Stats
+```diff
+@@ hackathon test suite: 3 results @@
++ FINALIST        Google Girl Hackathon     picked from 50,000+ candidates
++ 2ND RUNNER-UP   CodeShastra XII           built PujaVerify
++ 2ND RUNNER-UP   Catnip Infotech GenAI     GenAI supply chain system
+```
 
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=krishamaisheri&show_icons=true&theme=radical&hide_border=true" width="49%" alt="GitHub stats"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=krishamaisheri&layout=compact&theme=radical&hide_border=true" width="38%" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=krishamaisheri&theme=radical&hide_border=true" width="65%" alt="Contribution streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishamaisheri&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
-
-</div>
-
-<br>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="30" alt="🐍"> Snake vs. My Commits
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="32" alt="🐍"> Live Telemetry
 
 <div align="center">
 
@@ -151,34 +134,22 @@ Explainable triage decisions, plus an optimizer that assigns patients to hospita
   <img src="https://raw.githubusercontent.com/krishamaisheri/krishamaisheri/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/>
 </picture>
 
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishamaisheri&bg_color=0d1117&color=c4b5fd&line=db2777&point=4ef0c1&area=true&area_color=6d28d9&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
-<br>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="30" alt="✨"> Beyond Code
-
-<div align="center">
-
-🏸 &nbsp;Badminton smasher &nbsp;|&nbsp; 🎤 &nbsp;Singer &nbsp;|&nbsp; 🗣️ &nbsp;Debate enjoyer &nbsp;|&nbsp; 📚 &nbsp;Bookworm &nbsp;|&nbsp; ✍️ &nbsp;Writer
+<img src="https://streak-stats.demolab.com?user=krishamaisheri&hide_border=true&background=0d1117&ring=db2777&fire=4ef0c1&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="70%" alt="Contribution streak"/>
 
 </div>
 
-<br>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30" alt="👋"> Connect With Me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="32" alt="✨"> Off Duty
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krisha-maisheri)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishamaisheri)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krisha.maisheri16@gmail.com)
+| 🏸 | 🎤 | 🗣️ | 📚 | ✍️ |
+|:---:|:---:|:---:|:---:|:---:|
+| Badminton smasher | Singer | Debate enjoyer | Bookworm | Writer |
 
 <br>
 
-```python
->>> print("✨ Building AI agents, and keeping them honest ✨")
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6fb5,50:8e2de2,100:41295a&height=120&section=footer" width="100%" alt=""/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1500&color=DB2777&center=true&vCenter=true&width=600&lines=%3E+awaiting+your+input...;%3E+say+hi%2C+I+don't+hallucinate+replies" alt="Awaiting your input. Say hi."/>
 
 </div>
